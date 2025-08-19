@@ -44,9 +44,10 @@ A implementação das ferramentas na empresa Abstergo Industries tem como espera
 Recomenda-se a continuidade da utilização das ferramentas implementadas e a busca por novas tecnologias que possam melhorar ainda mais os processos da empresa.
 
 ## Anexos
-- Documentação AWS S3  
-- Documentação AWS RDS  
-- Documentação AWS Cost Explorer e Budgets  
+- [Documentação Amazon S3](https://docs.aws.amazon.com/pt_br/s3/index.html)  
+- [Documentação Amazon RDS](https://docs.aws.amazon.com/pt_br/rds/index.html)  
+- [Documentação AWS Cost Explorer](https://docs.aws.amazon.com/pt_br/cost-explorer/)  
+- [Documentação AWS Budgets](https://docs.aws.amazon.com/pt_br/cost-management/latest/userguide/budgets-managing-costs.html)  
 
 ---
 
